@@ -1,5 +1,5 @@
 context:
-  version: "5.11.0"
+  version: "5.12.1"
 
 package:
   name: certbot-dns-luadns
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-luadns/certbot_dns_luadns-${{ version }}.tar.gz
-  sha256: 49a0fd4e12c8cc09a6fc42a5f08d8d27adc2df6591e4ef7af60604b30f97a0cd
+  sha256: ab0fda0c872c06b3c72a1fb13ee540e58b910f03efac325c876c1d1466bcd1ff
 
 build:
   noarch: python
